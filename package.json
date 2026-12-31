@@ -22,7 +22,7 @@
     "motion": "^13.4.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.4"
+    "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
     "@capacitor/assets": "^3.0.5",
